@@ -1,0 +1,22 @@
+name: Deploy to Render
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Deploy to Render
+        run: |
+          # This is a placeholder. You would use a Render-specific deployment tool or API here.
+          # For a static site linked to GitHub, Render automatically deploys on push.
+          # If you need a more custom pipeline, you would use a tool like curl or Render's CLI.
+          echo "This step is for demonstration. Render handles deployment automatically."
+          echo "Your site will be live at: https://<your-render-project-name>.onrender.com"
